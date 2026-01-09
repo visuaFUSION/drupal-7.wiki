@@ -1,7 +1,5 @@
 # Overview
 
-**Drupal 7 LTSR documentation**
-
 **Drupal 7 LTSR documentation**  
 Official upstream Drupal 7 support ended January 5, 2025.  
 This long-term support fork continues with security updates and modern PHP compatibility.
