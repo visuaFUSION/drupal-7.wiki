@@ -1,4 +1,4 @@
-Official Drupal 7 support ended January 5, 2025.  Drupal 7 LTSR is a long-term support fork aimed at providing long term security updates and modern PHP support for the platform in order to allow sites not needing new features to continue to be viable as time goes on.
+_Official Drupal 7 support ended January 5, 2025.  Drupal 7 LTSR is a long-term support fork aimed at providing long term security updates and modern PHP support for the platform in order to allow sites not needing new features to continue to be viable as time goes on._
 
 ***
 All Drupal 7 documentation.
