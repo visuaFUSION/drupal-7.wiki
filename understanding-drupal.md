@@ -1,7 +1,7 @@
 # Understanding Drupal
 
-**Drupal 7 will no longer be supported after January 5, 2025.**  
-[Learn more and find resources for Drupal 7 sites](https://www.drupal.org/about/drupal-7/d7eol/partners)
+**Official Drupal 7 support ended January 5, 2025.**  
+**Drupal 7 LTSR is a long-term support fork aimed at providing long term security updates and modern PHP support for the platform in order to allow sites not needing new features to continue to be viable as time goes on.**
 
 This guide gives you a big picture overview of Drupal concepts, helping you to understand the framework behind Drupal.
 
